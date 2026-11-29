@@ -1,5 +1,6 @@
 {
-  "horario": "20:00",
+  "horario": "18:00",
+  "fixo": true,
   "atualizado": "2026-11-29",
-  "obs": "1 video por dia (pedido do Dennis)"
+  "obs": "1 video por dia, produzido de manha (antes das 12h), publicado sempre as 18h (pedido do Dennis)"
 }
