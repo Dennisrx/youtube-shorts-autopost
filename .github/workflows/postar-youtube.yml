@@ -1,0 +1,53 @@
+name: Postar no YouTube Shorts
+
+# Dispara quando você publica um Release com o vídeo (.mp4) e o meta.json anexados.
+# Também pode rodar manualmente (aba Actions > Run workflow) informando a tag do release.
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag do release com o vídeo"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependências
+        run: pip install google-api-python-client google-auth
+
+      - name: Baixar vídeo e meta.json do release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: |
+          mkdir -p entrada
+          gh release download "$TAG" --dir entrada --pattern "*.mp4" --pattern "meta.json"
+          ls -la entrada
+
+      - name: Enviar para o YouTube
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: python scripts/postar.py entrada "$TAG"
+
+      - name: Registrar postagem no repositório
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add postados/
+          git commit -m "Postado: ${{ github.event.release.tag_name || inputs.tag }}" || echo "nada para registrar"
+          git push
