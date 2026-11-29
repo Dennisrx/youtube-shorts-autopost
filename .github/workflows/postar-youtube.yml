@@ -16,6 +16,8 @@ permissions:
 
 jobs:
   upload:
+    # Só roda quando a variável YT_API_ATIVA = true (Settings > Secrets and variables > Actions > Variables)
+    if: vars.YT_API_ATIVA == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
