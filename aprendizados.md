@@ -14,6 +14,16 @@
    - Fala: mesma voz/modelo, texto natural e completo (não telegráfico), acentos mantidos, nada de atempo abaixo de 0,94 nem pausas que deixem a narração arrastada; ouça/confira a duração e os cortes antes de montar.
    - Animação: mesma fluidez do "Vulto do Viaduto" ou melhor — movimento de câmera contínuo, algo mudando a cada 2–3 s; nas pausas extras use movimento (push-in, fumaça, luz piscando, respiração), nunca tela parada. Renderize quadros de teste e OLHE antes do render completo.
    - Se alongar estiver deixando o vídeo lento ou feio, prefira um vídeo mais curto (acima de 62 s).
+5. **EFEITOS SONOROS DO ROTEIRO (pedido do Dennis, 30/11):** cada ação/objeto citado na narração ganha seu som real, em realce LEVE (−18 a −12 dB abaixo da voz, com fade curto; nunca brusco, exceto o jump scare): porta abrindo/rangendo, gotas pingando no chão, chuva/trovão distante, alguém bebendo/engolindo, passos no piso certo (madeira, asfalto, cascalho), chaves, respiração, vento, cachorro ao longe, relógio. Use o kit sfx/ (creak1–6, door_open, knob, lock, key, steps, clock, crickets, roomtone, wind_int, blow…) e, se faltar, baixe gravações reais do Mixkit pelo navegador (pesquise em mixkit.co/free-sound-effects/<tema>/, ex.: rain, water drip, drink, breath, thunder) e GUARDE no kit (Kit_Animacao_Terror/sfx) para reaproveitar. Nada sintetizado, nada de música protegida.
+6. **O QUE FAZ O TERROR "GOSTOSO" (pesquisa 30/11) — aplicar em todo roteiro/edição:**
+   - Medo com sensação de segurança é prazeroso: o público quer tensão crescente + alívio. Estruture: calma cotidiana → detalhe estranho → tensão crescente → susto → alívio curto → revelação final que reabre o medo (loop).
+   - Silêncio antes do susto: 1–2 s com a ambiência baixando (só um zumbido grave/respiração) e então o estouro. O contraste silêncio→impacto é o que faz pular.
+   - Som "falsamente tranquilo" (chuva, chuveiro, relógio, cigarras) relaxa o espectador e deixa o susto mais forte — use como cama nas cenas calmas.
+   - Drone grave contínuo nas cenas de ameaça invisível: o público sente algo que não vê.
+   - O que não se vê assusta mais: mostre a ameaça aos poucos (sombra, silhueta, olhos) e só revele inteira no clímax ou no jump scare.
+   - Jump scare = imagem perturbadora surgindo de repente + flash + ruído alto ao mesmo tempo (som chega antes de o cérebro processar). Um bom por vídeo; dois no máximo, para não banalizar.
+   - Gatilho sensorial que todo mundo conhece (cheiro ruim, respiração no ouvido, toque no ombro, sussurro chamando o nome) — destaque esses momentos com som e close.
+   - Final com pergunta pessoal ("Você entraria…?") estimula comentário e a "conversa depois do susto".
 3. Manter o formato do episódio "O Vulto do Viaduto" (aprovado: "ficou muito bom"): narração em 3ª pessoa (voz feminina contando a história do protagonista), cenários/personagens/ameaça desenhados para cada relato, paleta própria por episódio, legendas palavra por palavra, capa v2. Código do episódio em ferramentas/episodios/ como referência do motor (não copiar a arte).
 
 ## 2026-11-30 (segunda) — Analytics últimos 28 dias
