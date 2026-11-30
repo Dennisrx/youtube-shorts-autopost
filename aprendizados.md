@@ -10,6 +10,10 @@
    Se mesmo assim não chegar a 1:40, tudo bem: o mínimo continua 62 s (regra do TikTok) — NUNCA gaste mais créditos para alongar.
    - Vídeo mais longo exige retenção: algo mudando a cada 2–3 s e um "mini-gancho" a cada ~25 s.
 2. **JUMP SCARE**: sempre que o relato permitir (aparição, vulto, rosto, algo que surge de repente), inclua um jump scare de verdade: corte seco para a ameaça em close (≈0,4–0,8 s), flash branco/vermelho, tremor forte de câmera e som de impacto alto (impact + hit_drum + big_impact do kit), logo depois de um momento silencioso (abaixe a ambiência ~0,5 s antes para o susto pegar). Se o relato não tiver um momento que justifique, não force.
+4. **QUALIDADE EM PRIMEIRO LUGAR (pedido do Dennis):** economizar créditos e alongar o vídeo NUNCA pode piorar a animação nem a fala.
+   - Fala: mesma voz/modelo, texto natural e completo (não telegráfico), acentos mantidos, nada de atempo abaixo de 0,94 nem pausas que deixem a narração arrastada; ouça/confira a duração e os cortes antes de montar.
+   - Animação: mesma fluidez do "Vulto do Viaduto" ou melhor — movimento de câmera contínuo, algo mudando a cada 2–3 s; nas pausas extras use movimento (push-in, fumaça, luz piscando, respiração), nunca tela parada. Renderize quadros de teste e OLHE antes do render completo.
+   - Se alongar estiver deixando o vídeo lento ou feio, prefira um vídeo mais curto (acima de 62 s).
 3. Manter o formato do episódio "O Vulto do Viaduto" (aprovado: "ficou muito bom"): narração em 3ª pessoa (voz feminina contando a história do protagonista), cenários/personagens/ameaça desenhados para cada relato, paleta própria por episódio, legendas palavra por palavra, capa v2. Código do episódio em ferramentas/episodios/ como referência do motor (não copiar a arte).
 
 ## 2026-11-30 (segunda) — Analytics últimos 28 dias
