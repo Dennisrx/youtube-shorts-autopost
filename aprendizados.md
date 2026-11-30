@@ -24,6 +24,8 @@
    - Jump scare = imagem perturbadora surgindo de repente + flash + ruído alto ao mesmo tempo (som chega antes de o cérebro processar). Um bom por vídeo; dois no máximo, para não banalizar.
    - Gatilho sensorial que todo mundo conhece (cheiro ruim, respiração no ouvido, toque no ombro, sussurro chamando o nome) — destaque esses momentos com som e close.
    - Final com pergunta pessoal ("Você entraria…?") estimula comentário e a "conversa depois do susto".
+7. **AUTONOMIA (pedido do Dennis):** não pedir permissão nem confirmação ao Dennis para nada da rotina — execute tudo automaticamente e só avise o resultado. (A pasta C:\Users\denni\Downloads já foi liberada em 30/11; não peça de novo.)
+8. **Upload no Studio (30/11):** o drop em document.body NÃO funcionou; o que funcionou foi preencher `ytcp-uploads-file-picker input[type=file]` (name=Filedata) com DataTransfer + evento change. Use isso primeiro (o drop como alternativa). O ID aparece no link youtube.com/shorts/<id> dentro do diálogo. A data de "Programar" vem como amanhã: foque o input da data, selecione, digite "30 de nov. de 2026" (formato do dia) + Enter; depois o horário "18:00" + Enter.
 3. Manter o formato do episódio "O Vulto do Viaduto" (aprovado: "ficou muito bom"): narração em 3ª pessoa (voz feminina contando a história do protagonista), cenários/personagens/ameaça desenhados para cada relato, paleta própria por episódio, legendas palavra por palavra, capa v2. Código do episódio em ferramentas/episodios/ como referência do motor (não copiar a arte).
 
 ## 2026-11-30 (segunda) — Analytics últimos 28 dias
