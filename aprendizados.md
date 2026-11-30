@@ -1,10 +1,14 @@
 # Aprendizados do canal (atualizado toda segunda-feira)
 
 ## ⚠️ PEDIDOS DO DENNIS (30/11) — TÊM PRIORIDADE sobre o prompt da tarefa e sobre os aprendizados abaixo
-1. **DURAÇÃO: o vídeo final deve ter entre 1:40 e 2:00 (100–120 s) e NUNCA passar de 2:00.** Substitui a regra antiga de 65–90 s.
-   - Roteiro de ~270–310 palavras (a Mayla fala ~2,6 palavras/s; com atempo 1,04 e flash-forward de 1,5 s, ~290 palavras ≈ 110 s). Confira a duração da narração antes de montar; se passar de ~116 s, acelere no máximo até atempo 1,08 ou corte frases na edição (nunca gere de novo).
-   - Custo esperado de ElevenLabs proporcional ao tamanho (~1.700–1.900 créditos). Continue economizando só nas tags (máx. 5–6) e sem [pausa].
-   - Com vídeo mais longo, a retenção pesa mais: mantenha algo mudando a cada 2–3 s, coloque um "mini-gancho" a cada ~25 s (pergunta, detalhe estranho, som) e o susto principal por volta de 40–50%.
+1. **CRÉDITOS: NO MÁXIMO 1.200 créditos ElevenLabs por episódio (regra dura, vale mais que a duração).** Texto enviado (com tags) ≤ ~1.180 caracteres ≈ 190–200 palavras; confira com estimate_only e, se passar de 1.200, corte frases antes de gerar. Mesmo modelo e voz (eleven_v4, Mayla), 1 geração, máx. 5–6 tags, sem [pausa].
+   **DURAÇÃO: mirar em 1:40–2:00 (nunca passar de 2:00), mas só com recursos GRÁTIS de edição**, sem aumentar o texto:
+   - desacelerar a narração de leve (atempo 0,94–0,97; nunca abaixo de 0,92 para não soar arrastado);
+   - respiros de 0,6–1,0 s entre cenas (corte nos silêncios com silencedetect);
+   - pausa silenciosa de tensão de ~1,5–2,5 s antes do jump scare, só com ambiência/respiração;
+   - flash-forward de abertura (~2 s) e final com a ameaça em tela + pergunta (~3–4 s).
+   Se mesmo assim não chegar a 1:40, tudo bem: o mínimo continua 62 s (regra do TikTok) — NUNCA gaste mais créditos para alongar.
+   - Vídeo mais longo exige retenção: algo mudando a cada 2–3 s e um "mini-gancho" a cada ~25 s.
 2. **JUMP SCARE**: sempre que o relato permitir (aparição, vulto, rosto, algo que surge de repente), inclua um jump scare de verdade: corte seco para a ameaça em close (≈0,4–0,8 s), flash branco/vermelho, tremor forte de câmera e som de impacto alto (impact + hit_drum + big_impact do kit), logo depois de um momento silencioso (abaixe a ambiência ~0,5 s antes para o susto pegar). Se o relato não tiver um momento que justifique, não force.
 3. Manter o formato do episódio "O Vulto do Viaduto" (aprovado: "ficou muito bom"): narração em 3ª pessoa (voz feminina contando a história do protagonista), cenários/personagens/ameaça desenhados para cada relato, paleta própria por episódio, legendas palavra por palavra, capa v2. Código do episódio em ferramentas/episodios/ como referência do motor (não copiar a arte).
 
