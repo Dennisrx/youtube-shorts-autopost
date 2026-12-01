@@ -1,18 +1,23 @@
 {
   "nome": "os-olhos-vermelhos-do-cemiterio",
-  "titulo": "Algo bateu duas vezes no carro… no cemitério (relato real)",
-  "id": "jzI-wAifQuk",
+  "titulo": "Alguém bateu duas vezes no carro… no cemitério 👻",
+  "id": "ej-OGopSQ-M",
   "canal": "Canal Inconsistente (UCerOBT_RLi0l9B8IlpmzTqg)",
-  "url": "https://youtube.com/shorts/jzI-wAifQuk",
+  "url": "https://youtube.com/shorts/ej-OGopSQ-M",
   "visibilidade": "programado",
   "agendado_para": "2026-12-01T18:00:00-03:00",
   "playlist": "Relatos Reais de Terror",
-  "video_relacionado": "HZelkfr02_4",
+  "video_relacionado": "bChskcXztx0",
   "via": "YouTube Studio (navegador do app), vídeo puxado do GitHub (input do file-picker + change)",
-  "enviado_em": "2026-12-01T10:22:00-03:00",
-  "duracao_s": 110.7,
+  "enviado_em": "2026-12-01T12:40:00-03:00",
+  "duracao_s": 74.0,
   "fonte_url": "https://www.alemdaimaginacao.com/Relatos%201P/olhos_vermelhos.html",
   "creditos_elevenlabs": 1184,
   "copia_pc": "C:\\Users\\denni\\Downloads\\Shorts_Canal_Inconsistente\\2026-12-01_os-olhos-vermelhos-do-cemiterio.mp4",
-  "capa_tiktok_pc": "C:\\Users\\denni\\Downloads\\Shorts_Canal_Inconsistente\\2026-12-01_os-olhos-vermelhos-do-cemiterio_capa_tiktok.jpg"
+  "capa_tiktok_pc": "C:\\Users\\denni\\Downloads\\Shorts_Canal_Inconsistente\\2026-12-01_os-olhos-vermelhos-do-cemiterio_capa_tiktok.jpg",
+  "versao_longa_privada": {
+    "id": "jzI-wAifQuk",
+    "duracao_s": 110.7,
+    "motivo": "substituída pela versão curta (pedido do Dennis em 01/12); ficou PRIVADA, não excluída"
+  }
 }
