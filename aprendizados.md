@@ -1,8 +1,31 @@
 # Aprendizados do canal (atualizado toda segunda-feira)
 
+## 🚨 ESTRATÉGIA NOVA (01/12, pedido do Dennis: "quero que meu canal seja monetizado, faça o possível para ter a atenção das pessoas") — PRIORIDADE MÁXIMA: vale mais que o prompt da tarefa e que os itens abaixo
+Diagnóstico (Studio, 01/12 ~12h) — "Continuaram assistindo" × "Ignorado" e média assistida:
+| Short | formato | views | continuaram | média assistida | inscritos |
+|---|---|---|---|---|---|
+| Pisadeira (29/11) | 2ª pessoa/situação de todo mundo | 1.094 | 51% | ~23 s de 90 (26%) | +2 |
+| Passos no andar de cima (29/11) | "Você ouve passos…" | 1.047 | 48% | ~22 s de 87 (26%) | +7 |
+| Elevador 16º andar (29/11) | relato em 3ª pessoa | 813 | 35% | ~19 s de 87 (21%) | +5 |
+| Vulto do viaduto (30/11) | relato em 3ª pessoa | 438 | 35% | ~13 s de 85 (15%) | 0 |
+Conclusão: quando trocamos para "narradora conta a história do Fulano", o deslize subiu de ~50% para 65% e as views caíram pela metade. O feed dos Shorts (95% das views) só empurra vídeo que segura nos 2 primeiros segundos. Público: mulheres 25–44, Brasil.
+
+REGRAS (todas obrigatórias a partir de 02/12):
+1. **DURAÇÃO 62–75 s** (substitui o pedido de 1:40–2:00). Nada de esticar com pausas/atempo lento; ritmo rápido (atempo 1,0–1,06), respiros ≤0,35 s entre cenas, só UMA pausa de tensão curta (~0,5 s) antes do susto.
+2. **GANCHO NO QUADRO 0**: sem flash-forward mudo. A voz começa no primeiro quadro, junto com a imagem mais assustadora (a ameaça em close) e a legenda. Nada de texto parado sem voz.
+3. **ROTEIRO EM 2ª PESSOA** ("Você estaciona num cemitério… e alguém bate duas vezes no carro"): o espectador VIVE a história. Os fatos concretos do relato (cidade, ano, objetos) continuam, e logo no início vem "isso aconteceu de verdade em <cidade>". Mesma voz/modelo; texto ~150–170 palavras (≈ 950–1.050 créditos — também economiza).
+4. **1ª frase = pergunta ou afirmação que a pessoa reconhece da própria vida** ("Você já acordou e não conseguia se mexer?", "Sabe aquele barulho no telhado de madrugada?"). Nunca abrir com nome de personagem ou cidade.
+5. **ESCOLHA DO RELATO**: prefira situações domésticas e universais (quarto, cama, paralisia do sono, banheiro, corredor, espelho, telefone, celular, criança, cachorro latindo para o nada, barulho no forro). Evite relatos que dependem de contexto longo.
+6. **TÍTULO** no estilo dos 2 melhores: 2ª pessoa ou afirmação curta de situação + reticências + emoji (👻/😨), até ~55 caracteres; "(relato real)" só se couber. Ex.: "Você ouve batidas no carro… dentro do cemitério 👻".
+7. **Mini-gancho a cada ~20 s** ("mas o pior ainda não tinha acontecido…") e final que volta para a 1ª imagem (loop) + pergunta "Você faria X? Comente".
+8. **ANALYTICS TODO DIA** (não só segunda): no Passo 0, abra https://studio.youtube.com/video/<id do vídeo de ontem>/analytics/tab-overview/period-default, anote em postados/<slug>.json os campos views_24h, continuaram_pct e media_assistida_s, e compare com a tabela acima. Meta: continuaram ≥ 55% e média ≥ 35%. Se dois vídeos seguidos ficarem abaixo de 40%, mude o formato do gancho (ex.: começar pela pergunta em texto grande + voz).
+9. **Capa/1º quadro**: o 1º quadro do vídeo é o que aparece no feed — ameaça grande, olhos vermelhos, legenda já visível.
+10. **TikTok**: lembrar o Dennis toda vez de postar (dobra o alcance e o TikTok paga vídeos >1 min).
+
+
 ## ⚠️ PEDIDOS DO DENNIS (30/11) — TÊM PRIORIDADE sobre o prompt da tarefa e sobre os aprendizados abaixo
 1. **CRÉDITOS: NO MÁXIMO 1.200 créditos ElevenLabs por episódio (regra dura, vale mais que a duração).** Texto enviado (com tags) ≤ ~1.180 caracteres ≈ 190–200 palavras; confira com estimate_only e, se passar de 1.200, corte frases antes de gerar. Mesmo modelo e voz (eleven_v4, Mayla), 1 geração, máx. 5–6 tags, sem [pausa].
-   **DURAÇÃO: mirar em 1:40–2:00 (nunca passar de 2:00), mas só com recursos GRÁTIS de edição**, sem aumentar o texto:
+   **DURAÇÃO: ~~mirar em 1:40–2:00~~ SUBSTITUÍDO em 01/12 pela regra 1 da ESTRATÉGIA NOVA (62–75 s).** Itens abaixo só valem para respiros curtos:
    - desacelerar a narração de leve (atempo 0,94–0,97; nunca abaixo de 0,92 para não soar arrastado);
    - respiros de 0,6–1,0 s entre cenas (corte nos silêncios com silencedetect);
    - pausa silenciosa de tensão de ~1,5–2,5 s antes do jump scare, só com ambiência/respiração;
@@ -27,7 +50,7 @@
 7. **AUTONOMIA (pedido do Dennis):** não pedir permissão nem confirmação ao Dennis para nada da rotina — execute tudo automaticamente e só avise o resultado. (A pasta C:\Users\denni\Downloads já foi liberada em 30/11; não peça de novo.)
 8. **Upload no Studio (30/11):** o drop em document.body NÃO funcionou; o que funcionou foi preencher `ytcp-uploads-file-picker input[type=file]` (name=Filedata) com DataTransfer + evento change. Use isso primeiro (o drop como alternativa). O ID aparece no link youtube.com/shorts/<id> dentro do diálogo. A data de "Programar" vem como amanhã: foque o input da data, selecione, digite "30 de nov. de 2026" (formato do dia) + Enter; depois o horário "18:00" + Enter.
 9. **Técnico (01/12):** (a) ao cortar a narração, nunca use índice negativo (max(0, t−0,04)) — isso apagou a 1ª frase num teste; confira as palavras da cena s01 em align.json. (b) 1:50 de vídeo com -maxrate 9M passa de 100 MB: use -maxrate 6500k -bufsize 13M. (c) Rode ffmpeg longo em primeiro plano com `timeout` (não em segundo plano) para não ficar processo antigo escrevendo o mesmo arquivo. (d) Sons Mixkit salvos em sfx/ do kit desta sessão: car_arrive 1536, car_by 1538, car_slam 1564, car_door_close 3129, creature_breath 2234, creature_little 2873, cat_roar 89, creature_screech 307, knock_door 197. (e) Vídeo relacionado e miniatura personalizada já funcionam (verificação aprovada). (f) Data do Programar: abra o calendário e clique no dia; depois triple-click no campo de hora, digite 18:00 + Enter.
-3. Manter o formato do episódio "O Vulto do Viaduto" (aprovado: "ficou muito bom"): narração em 3ª pessoa (voz feminina contando a história do protagonista), cenários/personagens/ameaça desenhados para cada relato, paleta própria por episódio, legendas palavra por palavra, capa v2. Código do episódio em ferramentas/episodios/ como referência do motor (não copiar a arte).
+3. Manter o visual do episódio "O Vulto do Viaduto" (aprovado: "ficou muito bom") — MAS a narração agora é em 2ª pessoa (ver ESTRATÉGIA NOVA), cenários/personagens/ameaça desenhados para cada relato, paleta própria por episódio, legendas palavra por palavra, capa v2. Código do episódio em ferramentas/episodios/ como referência do motor (não copiar a arte).
 
 ## 2026-11-30 (segunda) — Analytics últimos 28 dias
 - Canal: 2,7 mil views, 16,2 h de exibição, +9 inscritos (total 9).
