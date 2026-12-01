@@ -11,16 +11,32 @@ Diagnóstico (Studio, 01/12 ~12h) — "Continuaram assistindo" × "Ignorado" e m
 Conclusão: quando trocamos para "narradora conta a história do Fulano", o deslize subiu de ~50% para 65% e as views caíram pela metade. O feed dos Shorts (95% das views) só empurra vídeo que segura nos 2 primeiros segundos. Público: mulheres 25–44, Brasil.
 
 REGRAS (todas obrigatórias a partir de 02/12):
-1. **DURAÇÃO 45–60 s** (atualizado 01/12: o Dennis quer foco SÓ no YouTube Shorts, então não precisamos mais passar de 1 minuto por causa do TikTok; vídeo mais curto = maior % assistida = mais alcance no feed). Substitui os 65–90 s do prompt e o pedido de 1:40–2:00. Nada de esticar com pausas/atempo lento; ritmo rápido (atempo 1,0–1,06), respiros ≤0,35 s entre cenas, só UMA pausa de tensão curta (~0,5 s) antes do susto.
+1. **DURAÇÃO 62–70 s** (o Dennis continua postando no TikTok, que só paga acima de 1 min; o mais curto possível acima disso = maior % assistida no YouTube). Substitui os 65–90 s do prompt e o pedido de 1:40–2:00. Nada de esticar com pausas/atempo lento; ritmo rápido (atempo 1,0–1,06), respiros ≤0,35 s entre cenas, só UMA pausa de tensão curta (~0,5 s) antes do susto.
 2. **GANCHO NO QUADRO 0**: sem flash-forward mudo. A voz começa no primeiro quadro, junto com a imagem mais assustadora (a ameaça em close) e a legenda. Nada de texto parado sem voz.
-3. **ROTEIRO EM 2ª PESSOA** ("Você estaciona num cemitério… e alguém bate duas vezes no carro"): o espectador VIVE a história. Os fatos concretos do relato (cidade, ano, objetos) continuam, e logo no início vem "isso aconteceu de verdade em <cidade>". Mesma voz/modelo; texto ~110–130 palavras (≈ 700–850 créditos — também economiza).
+3. **ROTEIRO EM 2ª PESSOA** ("Você estaciona num cemitério… e alguém bate duas vezes no carro"): o espectador VIVE a história. Os fatos concretos do relato (cidade, ano, objetos) continuam, e logo no início vem "isso aconteceu de verdade em <cidade>". Mesma voz/modelo; texto ~140–155 palavras (≈ 900–1.000 créditos — também economiza).
 4. **1ª frase = pergunta ou afirmação que a pessoa reconhece da própria vida** ("Você já acordou e não conseguia se mexer?", "Sabe aquele barulho no telhado de madrugada?"). Nunca abrir com nome de personagem ou cidade.
 5. **ESCOLHA DO RELATO**: prefira situações domésticas e universais (quarto, cama, paralisia do sono, banheiro, corredor, espelho, telefone, celular, criança, cachorro latindo para o nada, barulho no forro). Evite relatos que dependem de contexto longo.
 6. **TÍTULO** no estilo dos 2 melhores: 2ª pessoa ou afirmação curta de situação + reticências + emoji (👻/😨), até ~55 caracteres; "(relato real)" só se couber. Ex.: "Você ouve batidas no carro… dentro do cemitério 👻".
 7. **Mini-gancho a cada ~20 s** ("mas o pior ainda não tinha acontecido…") e final que volta para a 1ª imagem (loop) + pergunta "Você faria X? Comente".
 8. **ANALYTICS TODO DIA** (não só segunda): no Passo 0, abra https://studio.youtube.com/video/<id do vídeo de ontem>/analytics/tab-overview/period-default, anote em postados/<slug>.json os campos views_24h, continuaram_pct e media_assistida_s, e compare com a tabela acima. Meta: continuaram ≥ 55% e média ≥ 35%. Se dois vídeos seguidos ficarem abaixo de 40%, mude o formato do gancho (ex.: começar pela pergunta em texto grande + voz).
 9. **Capa/1º quadro**: o 1º quadro do vídeo é o que aparece no feed — ameaça grande, olhos vermelhos, legenda já visível.
-10. **FOCO SÓ NO YOUTUBE SHORTS (pedido do Dennis, 01/12):** NÃO prepare mais nada de TikTok — sem bloco "📱 TikTok" na mensagem final, sem capa_tiktok.jpg no PC e sem legenda_tiktok no meta. A capa 9:16 do YouTube continua. A mensagem final fica: título, link, programado 18:00, créditos gastos, números do vídeo de ontem (continuaram %, média assistida, views) e o que foi ajustado por causa deles.
+10. **TIKTOK CONTINUA COMO RECOMENDAÇÃO** (o Dennis posta): manter o bloco "📱 TikTok" na mensagem final, a capa_tiktok.jpg e a cópia no PC. Mas o objetivo de MONETIZAÇÃO e todas as decisões de formato são guiados pelos números do YOUTUBE.
+11. **CICLO DE MELHORIA — OBRIGATÓRIO ANTES DE CRIAR CADA VÍDEO (pedido do Dennis, 01/12):**
+   a) Abra o Studio (Conteúdo → Shorts) e o Analytics de CADA Short dos últimos 7 dias (https://studio.youtube.com/video/<id>/analytics/tab-overview/period-default): views, "Continuaram assistindo" %, tempo de exibição (→ média assistida = horas×3600/views), marcações Gostei, inscritos ganhos, origem do tráfego; e o Analytics do canal (views/inscritos 28 dias).
+   b) Atualize a tabela "📊 HISTÓRICO" abaixo (uma linha por vídeo, com o que ele tinha de diferente: formato do gancho, tema, duração, título, horário) e salve também em postados/<slug>.json.
+   c) Compare: o que os melhores têm em comum (tema, 1ª frase, título, duração) e o que os piores têm. Escreva 2–3 linhas de diagnóstico + "o que vou mudar hoje".
+   d) Regra de decisão: se o último vídeo MELHOROU (continuaram % e views acima da média dos anteriores) → MANTENHA a fórmula e mude no máximo UMA coisa pequena para testar. Se PIOROU → volte à fórmula do melhor vídeo até hoje e teste UMA mudança diferente. Nunca mude tudo de uma vez (senão não dá para saber o que funcionou).
+   e) Quando a fórmula estiver dando bons resultados de forma estável (≥55% continuaram e views subindo por 3 vídeos), congele-a como "FÓRMULA APROVADA" aqui e só faça ajustes finos.
+   f) Na mensagem final ao Dennis, inclua 2–3 linhas: como foi o vídeo anterior, o que aprendeu e o que mudou (ou manteve) no de hoje.
+
+## 📊 HISTÓRICO (atualizar todo dia)
+| data | Short (id) | duração | gancho/formato | views | continuaram | média assistida | gostei | inscritos |
+|---|---|---|---|---|---|---|---|---|
+| 29/11 | Pisadeira (bChskcXztx0) | 1:30 | 2ª pessoa, "Ele acordou e não conseguia se mexer" | 1.094 | 51% | ~23 s | 20 | +2 |
+| 29/11 | Passos no andar de cima (WcEsbj1AJRk) | 1:27 | 2ª pessoa, "Você ouve passos…" | 1.047 | 48% | ~22 s | 21 | +7 |
+| 29/11 | Elevador 16º andar (ES7jrG-eZ98) | 1:27 | 3ª pessoa, relato real | 813 | 35% | ~19 s | 16 | +5 |
+| 30/11 | Vulto do viaduto (HZelkfr02_4) | 1:25 | 3ª pessoa, flash-forward mudo 1,5 s | 438 | 35% | ~13 s | 10 | 0 |
+| 01/12 | Cemitério (ej-OGopSQ-M) | 1:14 | 3ª pessoa, voz no 1º quadro, título com 👻 | (medir 02/12) | | | | |
 
 
 ## ⚠️ PEDIDOS DO DENNIS (30/11) — TÊM PRIORIDADE sobre o prompt da tarefa e sobre os aprendizados abaixo
