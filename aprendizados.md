@@ -29,6 +29,20 @@ REGRAS (todas obrigatórias a partir de 02/12):
    e) Quando a fórmula estiver dando bons resultados de forma estável (≥55% continuaram e views subindo por 3 vídeos), congele-a como "FÓRMULA APROVADA" aqui e só faça ajustes finos.
    f) Na mensagem final ao Dennis, inclua 2–3 linhas: como foi o vídeo anterior, o que aprendeu e o que mudou (ou manteve) no de hoje.
 
+12. **ESTUDO DO MERCADO — TODO DIA, ANTES DE CRIAR O VÍDEO, junto com o ciclo do item 11 (pedido do Dennis, 01/12):**
+   a) No navegador embutido, busque Shorts parecidos: https://www.youtube.com/results?search_query=hist%C3%B3ria+de+terror+anima%C3%A7%C3%A3o+shorts&sp=EgIYAQ%253D%253D (e varie: "terror animado", "creepypasta animação", "lenda urbana animação"). Leia título, views e idade dos ~30 primeiros (JS: links a[href*="/shorts/"] e o texto do card).
+   b) Abra 1–2 dos que têm muitas views recentes e veja duração, 1ª frase, estilo visual e ritmo.
+   c) Anote aqui em "🔎 MERCADO" o que se repete nos que estouram, e aplique UMA ideia no vídeo do dia (respeitando a regra de mudar uma coisa por vez do item 11d).
+   d) **Liberdade total de formato (autorizada pelo Dennis):** se os números não melhorarem, pode mudar a animação (mais terror, mais suave, outro estilo de personagem/cenário), o tipo de história ou o tom. Pode adaptar o formato dos que dão certo, mas sem copiar personagens, marcas ou roteiros de outros canais (desmonetiza).
+
+## 🔎 MERCADO (01/12, 1ª olhada — busca "história de terror animação shorts")
+- Os que estouram (100 mil a 7 milhões de views) quase nunca são "relato real em 3ª pessoa". São PREMISSAS CURTAS COM REGRA ou "E SE…", em 2ª pessoa: "O número na sua cabeça são os passos da criatura que te persegue" (179 mil/2 dias), "Uma pergunta. Se o monstro souber, ele te come" (586 mil/2 dias), "Toda noite ele bate e pergunta: QUEM VOCÊ MAIS AMA?" (62 mil/18 h), "À noite, tranque as janelas" (5,2 mi), "Nunca ignore um latido à noite" (2 mi), "Se um dia o seu cachorro agir assim… FUJA" (2,2 mi).
+- Muitos sucessos têm CRIANÇA/FAMÍLIA em situação do dia a dia + reviravolta: "O papai soltou a bicicleta… mas outra coisa ainda estava segurando!!!" (511 mil em 1 dia, só 35 s), "Ele desceu o tobogã… e nunca mais saiu!!!" (622 mil/3 dias), "O monstro das cócegas saiu de debaixo da cama" (2,8 mi).
+- Títulos: frase de situação + "…" + promessa de reviravolta, às vezes em CAIXA ALTA, com 😱/😨. Muitos com 30–60 s.
+- Estilo "animação Roblox" tem os maiores números (5–7 mi).
+- Folclore BR (Velho do Saco, Corpo Seco, Ipupiara) e "relatos" aparecem com poucas views.
+- HIPÓTESE PARA TESTAR: usar o relato como base, mas embalar como premissa/regra em 2ª pessoa ("Se alguém bater duas vezes no seu carro à noite… não olhe para trás") e incluir família/criança quando o relato tiver.
+
 ## 📊 HISTÓRICO (atualizar todo dia)
 | data | Short (id) | duração | gancho/formato | views | continuaram | média assistida | gostei | inscritos |
 |---|---|---|---|---|---|---|---|---|
