@@ -11,16 +11,16 @@ Diagnóstico (Studio, 01/12 ~12h) — "Continuaram assistindo" × "Ignorado" e m
 Conclusão: quando trocamos para "narradora conta a história do Fulano", o deslize subiu de ~50% para 65% e as views caíram pela metade. O feed dos Shorts (95% das views) só empurra vídeo que segura nos 2 primeiros segundos. Público: mulheres 25–44, Brasil.
 
 REGRAS (todas obrigatórias a partir de 02/12):
-1. **DURAÇÃO 62–75 s** (substitui o pedido de 1:40–2:00). Nada de esticar com pausas/atempo lento; ritmo rápido (atempo 1,0–1,06), respiros ≤0,35 s entre cenas, só UMA pausa de tensão curta (~0,5 s) antes do susto.
+1. **DURAÇÃO 45–60 s** (atualizado 01/12: o Dennis quer foco SÓ no YouTube Shorts, então não precisamos mais passar de 1 minuto por causa do TikTok; vídeo mais curto = maior % assistida = mais alcance no feed). Substitui os 65–90 s do prompt e o pedido de 1:40–2:00. Nada de esticar com pausas/atempo lento; ritmo rápido (atempo 1,0–1,06), respiros ≤0,35 s entre cenas, só UMA pausa de tensão curta (~0,5 s) antes do susto.
 2. **GANCHO NO QUADRO 0**: sem flash-forward mudo. A voz começa no primeiro quadro, junto com a imagem mais assustadora (a ameaça em close) e a legenda. Nada de texto parado sem voz.
-3. **ROTEIRO EM 2ª PESSOA** ("Você estaciona num cemitério… e alguém bate duas vezes no carro"): o espectador VIVE a história. Os fatos concretos do relato (cidade, ano, objetos) continuam, e logo no início vem "isso aconteceu de verdade em <cidade>". Mesma voz/modelo; texto ~150–170 palavras (≈ 950–1.050 créditos — também economiza).
+3. **ROTEIRO EM 2ª PESSOA** ("Você estaciona num cemitério… e alguém bate duas vezes no carro"): o espectador VIVE a história. Os fatos concretos do relato (cidade, ano, objetos) continuam, e logo no início vem "isso aconteceu de verdade em <cidade>". Mesma voz/modelo; texto ~110–130 palavras (≈ 700–850 créditos — também economiza).
 4. **1ª frase = pergunta ou afirmação que a pessoa reconhece da própria vida** ("Você já acordou e não conseguia se mexer?", "Sabe aquele barulho no telhado de madrugada?"). Nunca abrir com nome de personagem ou cidade.
 5. **ESCOLHA DO RELATO**: prefira situações domésticas e universais (quarto, cama, paralisia do sono, banheiro, corredor, espelho, telefone, celular, criança, cachorro latindo para o nada, barulho no forro). Evite relatos que dependem de contexto longo.
 6. **TÍTULO** no estilo dos 2 melhores: 2ª pessoa ou afirmação curta de situação + reticências + emoji (👻/😨), até ~55 caracteres; "(relato real)" só se couber. Ex.: "Você ouve batidas no carro… dentro do cemitério 👻".
 7. **Mini-gancho a cada ~20 s** ("mas o pior ainda não tinha acontecido…") e final que volta para a 1ª imagem (loop) + pergunta "Você faria X? Comente".
 8. **ANALYTICS TODO DIA** (não só segunda): no Passo 0, abra https://studio.youtube.com/video/<id do vídeo de ontem>/analytics/tab-overview/period-default, anote em postados/<slug>.json os campos views_24h, continuaram_pct e media_assistida_s, e compare com a tabela acima. Meta: continuaram ≥ 55% e média ≥ 35%. Se dois vídeos seguidos ficarem abaixo de 40%, mude o formato do gancho (ex.: começar pela pergunta em texto grande + voz).
 9. **Capa/1º quadro**: o 1º quadro do vídeo é o que aparece no feed — ameaça grande, olhos vermelhos, legenda já visível.
-10. **TikTok**: lembrar o Dennis toda vez de postar (dobra o alcance e o TikTok paga vídeos >1 min).
+10. **FOCO SÓ NO YOUTUBE SHORTS (pedido do Dennis, 01/12):** NÃO prepare mais nada de TikTok — sem bloco "📱 TikTok" na mensagem final, sem capa_tiktok.jpg no PC e sem legenda_tiktok no meta. A capa 9:16 do YouTube continua. A mensagem final fica: título, link, programado 18:00, créditos gastos, números do vídeo de ontem (continuaram %, média assistida, views) e o que foi ajustado por causa deles.
 
 
 ## ⚠️ PEDIDOS DO DENNIS (30/11) — TÊM PRIORIDADE sobre o prompt da tarefa e sobre os aprendizados abaixo
@@ -30,7 +30,7 @@ REGRAS (todas obrigatórias a partir de 02/12):
    - respiros de 0,6–1,0 s entre cenas (corte nos silêncios com silencedetect);
    - pausa silenciosa de tensão de ~1,5–2,5 s antes do jump scare, só com ambiência/respiração;
    - flash-forward de abertura (~2 s) e final com a ameaça em tela + pergunta (~3–4 s).
-   Se mesmo assim não chegar a 1:40, tudo bem: o mínimo continua 62 s (regra do TikTok) — NUNCA gaste mais créditos para alongar.
+   (Sem mínimo de 62 s: o TikTok saiu da rotina em 01/12. Ver ESTRATÉGIA NOVA, regra 1.) NUNCA gaste mais créditos para alongar.
    - Vídeo mais longo exige retenção: algo mudando a cada 2–3 s e um "mini-gancho" a cada ~25 s.
 2. **JUMP SCARE**: sempre que o relato permitir (aparição, vulto, rosto, algo que surge de repente), inclua um jump scare de verdade: corte seco para a ameaça em close (≈0,4–0,8 s), flash branco/vermelho, tremor forte de câmera e som de impacto alto (impact + hit_drum + big_impact do kit), logo depois de um momento silencioso (abaixe a ambiência ~0,5 s antes para o susto pegar). Se o relato não tiver um momento que justifique, não force.
 4. **QUALIDADE EM PRIMEIRO LUGAR (pedido do Dennis):** economizar créditos e alongar o vídeo NUNCA pode piorar a animação nem a fala.
